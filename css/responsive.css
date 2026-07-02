@@ -1,0 +1,107 @@
+/* ================================================
+   RESPONSIVE — All Media Queries (centralized)
+   ================================================ */
+
+@media (max-width: 900px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 24px 30px;
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .hero-label, .hero-title-row, .hero-cta, .hero-highlights, .hero-socials, .hero-competencies {
+        justify-content: center;
+    }
+
+    .hero-profile {
+        width: 240px;
+        height: 240px;
+        margin: 0 auto;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 3px solid var(--accent);
+    }
+    
+    .hero-profile::before {
+        display: none;
+    }
+
+    .hero-profile .profile-img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .hero-profile:hover .profile-img {
+        transform: scale(1.08);
+    }
+
+    section {
+        padding: 60px 24px;
+    }
+
+    .contact-section {
+        padding: 80px 24px;
+    }
+
+    footer {
+        padding: 20px 24px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .navbar {
+        padding: 16px 24px;
+    }
+
+    .navbar.scrolled {
+        padding: 10px 24px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-toggle {
+        display: flex;
+    }
+
+    .hero-stats {
+        gap: 24px;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+        gap: 12px;
+    }
+
+    .tool-card {
+        padding: 20px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-name {
+        font-size: 2.6rem;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
